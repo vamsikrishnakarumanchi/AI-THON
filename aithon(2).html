@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Wellness Monitor</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{
+        background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+        font-family: "segoe UI", sans-serif;
+    }
+    
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1>🌱 Student Wellness Monitor</h1>
+    <button id="toggle-dark">🌙 Dark Mode</button>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="dashboard">
+
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <ul>
+        <li>🏠 Home</li>
+        <li>📅 Calendar</li>
+        <li>📊 Trends</li>
+        <li>💡 Tips</li>
+        <li>⚙ Settings</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+      
+      <!-- Mood Check-in -->
+      <section class="card">
+        <h2>Daily Mood Check-in</h2>
+        <select id="mood">
+          <option>Select Mood</option>
+          <option>😊 Happy</option>
+          <option>😐 Neutral</option>
+          <option>😔 Sad</option>
+        </select>
+        <textarea placeholder="Write a short note..."></textarea>
+        <button>Submit</button>
+      </section>
+
+      <!-- Recommendation -->
+      <section class="card">
+        <h2>💡 Wellness Recommendation</h2>
+        <p>"Take a 10-minute walk today to refresh your mind."</p>
+      </section>
+
+      <!-- Charts & Stats -->
+      <section class="card">
+        <h2>📊 Mood Trends</h2>
+        <div class="chart-placeholder">[ Chart Will Be Shown Here ]</div>
+      </section>
+
+      <!-- Progress Badges -->
+      <section class="card badges">
+        <h2>🏆 Achievements</h2>
+        <div class="badge">🔥 7-Day Streak</div>
+        <div class="badge">🌟 Positive Week</div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Made with ❤ for Student Wellness</p>
+  </footer>
+
+  <script>
+    // Dark mode toggle
+    document.getElementById("toggle-dark").addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+    });
+  </script>
+</body>
+</html>
